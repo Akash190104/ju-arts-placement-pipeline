@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-29T21:40:24",
+  "stats": {
+    "total_raw": 1050,
+    "total_deduped": 449,
+    "by_platform": {
+      "Indeed": 246,
+      "LinkedIn": 42,
+      "DevNetJobsIndia": 41,
+      "Naukri": 86,
+      "Glassdoor": 34
+    },
+    "by_primary_department": {
+      "Bengali": 24,
+      "Comparative Literature": 23,
+      "Economics": 28,
+      "Education": 59,
+      "English": 70,
+      "Film Studies": 30,
+      "History": 20,
+      "International Relations": 11,
+      "Journalism & Mass Communication": 27,
+      "Library & Information Science": 28,
+      "Linguistics": 27,
+      "Philosophy": 12,
+      "Physical Education & Sports Science": 25,
+      "Sanskrit": 18,
+      "Sociology": 47
+    },
+    "by_accessible_department": {
+      "Bengali": 71,
+      "Comparative Literature": 77,
+      "Economics": 67,
+      "Education": 95,
+      "English": 129,
+      "Film Studies": 37,
+      "History": 49,
+      "International Relations": 66,
+      "Journalism & Mass Communication": 82,
+      "Library & Information Science": 36,
+      "Linguistics": 45,
+      "Philosophy": 37,
+      "Physical Education & Sports Science": 63,
+      "Sanskrit": 36,
+      "Sociology": 73
+    },
+    "with_hr_email": 96,
+    "with_secondary_departments": 256
+  },
+  "emails_by_platform": {
+    "LinkedIn": 6,
+    "Indeed": 49,
+    "DevNetJobsIndia": 41
+  },
+  "multi_department_pct": 57.0,
+  "filter_and_dedup_breakdown": {
+    "excluded:non_arts_role": 12,
+    "excluded:high_experience_jd": 21,
+    "excluded:low_relevance": 274,
+    "excluded:manager_without_junior_exception": 86,
+    "excluded:senior_title": 147,
+    "excluded:senior_jd_role": 7,
+    "excluded:senior_manager_modifier": 4,
+    "deduplicated": 50
+  },
+  "platform_diagnostics": {}
+}

@@ -1,0 +1,50 @@
+# ==============================================================================
+# JADAVPUR UNIVERSITY, FACULTY OF ARTS — MANUAL JOB LEADS INGESTION TEMPLATE
+# ==============================================================================
+#
+# WHY THIS FILE EXISTS:
+# Many high-value campus & fresher hiring leads are shared inside logged-in
+# LinkedIn curator feeds (e.g., https://www.linkedin.com/in/nirmalya-kanungo-75a0a025a),
+# alumni LinkedIn posts, WhatsApp placement groups, and faculty email forwards.
+# Because we NEVER scrape behind login walls or bypass anti-bot gates,
+# Placement Coordinators can paste verified posts right here and automatically
+# score, deduplicate, and merge them into the master dataset!
+#
+# HOW TO USE (3 SIMPLE STEPS):
+#   1. Copy the template block below, REMOVE the leading `# ` from each line,
+#      and fill in the fields from the LinkedIn post / WhatsApp forward.
+#   2. Separate multiple job leads with a line containing `---`.
+#   3. Run the ingester and rebuild the Excel workbook:
+#        /Users/akash/Projects/placement/.venv/bin/python scripts/02c_ingest_manual_posts.py
+#        /Users/akash/Projects/placement/.venv/bin/python scripts/03_build_workbook.py
+#
+# NOTES:
+#   - Lines starting with `#` are ignored (commented out), so the example below
+#     will NOT inject fake rows into `data/scored_jobs.json`.
+#   - `Company` and `Title` are required. All other fields are optional.
+#   - If you paste the full JD text under `Description:`, the ingester will
+#     automatically extract public HR emails, recruiter LinkedIn URLs, work mode,
+#     sector, and multi-department scores across all 15 JU Arts departments!
+#   - To test without modifying files, pass `--dry-run`:
+#        /Users/akash/Projects/placement/.venv/bin/python scripts/02c_ingest_manual_posts.py --dry-run
+#
+# ==============================================================================
+# EXAMPLE TEMPLATE (Uncomment and edit real leads below the dashed line):
+# ==============================================================================
+# ---
+# Company: Example Publishing House Pvt. Ltd.
+# Title: Editorial & Content Associate (Fresher)
+# Location: Kolkata / Hybrid
+# URL: https://www.linkedin.com/in/nirmalya-kanungo-75a0a025a
+# Source: LinkedIn Curated Feed
+# Date: 2026-12-29
+# HR_Name: Priya Sen
+# HR_Email: careers@example-publisher.in
+# Contact_LinkedIn: https://www.linkedin.com/in/priya-sen-hr
+# Description: Looking for Arts/Humanities graduates (English, Comparative Literature,
+# Bengali, History, or Journalism) for copyediting, manuscript proofreading,
+# bilingual Bengali-English content writing, and editorial research.
+# Freshers (0-2 years) welcome. Send CV to careers@example-publisher.in.
+# ---
+#
+# PASTE REAL VERIFIED LEADS BELOW THIS LINE (without `#` prefixes):

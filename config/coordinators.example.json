@@ -1,0 +1,418 @@
+{
+  "coordinators": [
+    {
+      "name": "Ananya Mani",
+      "department": "Bengali",
+      "role": "UG4 Coordinator",
+      "email": "coordinator01@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Sutanu Kapat",
+      "department": "Bengali",
+      "role": "UG4 — Central Coordinator (Language Domain)",
+      "email": "coordinator02@example.com",
+      "phone": "+91-0000000000",
+      "is_central": true,
+      "central_domain": "Language Domain"
+    },
+    {
+      "name": "Sujoy Das",
+      "department": "Bengali",
+      "role": "PG2 Coordinator",
+      "email": "coordinator03@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Hritam Biswas",
+      "department": "Bengali",
+      "role": "PG2 Coordinator",
+      "email": "coordinator04@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Mita Pramanik",
+      "department": "Bengali",
+      "role": "PG2 (Evening) Coordinator",
+      "email": "coordinator05@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Sourav Mandal",
+      "department": "Bengali",
+      "role": "PG2 Coordinator",
+      "email": "coordinator06@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Samya Dey",
+      "department": "Comparative Literature",
+      "role": "UG4 Coordinator",
+      "email": "coordinator07@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Waishi Banerjee",
+      "department": "Comparative Literature",
+      "role": "UG4 Coordinator",
+      "email": "coordinator08@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Shrotriya Maitra",
+      "department": "Comparative Literature",
+      "role": "PG2 Coordinator",
+      "email": "coordinator09@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Sumedha Ghosh",
+      "department": "Comparative Literature",
+      "role": "PG2 — Central Coordinator (Language Domain)",
+      "email": "coordinator10@example.com",
+      "phone": "+91-0000000000",
+      "is_central": true,
+      "central_domain": "Language Domain"
+    },
+    {
+      "name": "Sania Barick",
+      "department": "Economics",
+      "role": "UG4 Coordinator",
+      "email": "coordinator11@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Pritam Hatua",
+      "department": "Economics",
+      "role": "UG4 Coordinator",
+      "email": "coordinator12@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Dayita Banerjee",
+      "department": "Economics",
+      "role": "PG2 Coordinator",
+      "email": "coordinator13@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Swaham Chakraborty",
+      "department": "Economics",
+      "role": "PG2 Coordinator",
+      "email": "coordinator14@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Nabarupa Sarkar",
+      "department": "English",
+      "role": "UG4 Coordinator",
+      "email": "coordinator15@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Sagnik Kundu",
+      "department": "English",
+      "role": "UG4 Coordinator",
+      "email": "coordinator16@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Senjuti Mazumder",
+      "department": "English",
+      "role": "PG2 Coordinator",
+      "email": "coordinator17@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Subhangi Bose",
+      "department": "English",
+      "role": "PG2 Coordinator",
+      "email": "coordinator18@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Rohit Gharami",
+      "department": "Film Studies",
+      "role": "PG2 Coordinator",
+      "email": "coordinator19@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Antariksha Chatterjee",
+      "department": "History",
+      "role": "UG4 — Central Coordinator (Social Sciences)",
+      "email": "coordinator20@example.com",
+      "phone": "+91-0000000000",
+      "is_central": true,
+      "central_domain": "Social Sciences"
+    },
+    {
+      "name": "Kisha Pal",
+      "department": "History",
+      "role": "UG4 Coordinator",
+      "email": "coordinator21@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Trinanjana Naskar",
+      "department": "History",
+      "role": "PG2 — Central Coordinator (Social Sciences)",
+      "email": "coordinator22@example.com",
+      "phone": "+91-0000000000",
+      "is_central": true,
+      "central_domain": "Social Sciences"
+    },
+    {
+      "name": "Saikat Zaman",
+      "department": "History",
+      "role": "PG2 Coordinator",
+      "email": "coordinator23@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Rayhana Hossain",
+      "department": "International Relations",
+      "role": "UG4 Coordinator",
+      "email": "coordinator24@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Mayukh Ghosh",
+      "department": "International Relations",
+      "role": "UG4 Coordinator",
+      "email": "coordinator25@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Jishnu Roy",
+      "department": "International Relations",
+      "role": "PG2 Coordinator",
+      "email": "coordinator26@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Devasmita Dutta",
+      "department": "International Relations",
+      "role": "PG2 Coordinator",
+      "email": "coordinator27@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Soumodip Adhikary",
+      "department": "Journalism & Mass Communication",
+      "role": "PG2 Coordinator",
+      "email": "coordinator28@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Chandrima Bhadra",
+      "department": "Library & Information Science",
+      "role": "UG (BLISc) Coordinator",
+      "email": "coordinator29@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Fiyz Alam",
+      "department": "Library & Information Science",
+      "role": "UG (BLISc) Coordinator",
+      "email": "coordinator30@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Nandita Saha",
+      "department": "Library & Information Science",
+      "role": "PG (MLISc) Coordinator",
+      "email": "coordinator31@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Pravasmita Karjee",
+      "department": "Library & Information Science",
+      "role": "PG (MLISc) Coordinator",
+      "email": "coordinator32@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Subrajit Ghosh",
+      "department": "Library & Information Science",
+      "role": "PG (MLISc – DL) Coordinator",
+      "email": "coordinator33@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Ataur Islam",
+      "department": "Library & Information Science",
+      "role": "PG (MLISc – DL) Coordinator",
+      "email": "coordinator34@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Eelina Biswas",
+      "department": "Linguistics",
+      "role": "PG2 Coordinator",
+      "email": "coordinator35@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Md Raihan Reja",
+      "department": "Physical Education & Sports Science",
+      "role": "UG2 (BPEd-2) Coordinator",
+      "email": "coordinator36@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Ijajul Haque",
+      "department": "Physical Education & Sports Science",
+      "role": "PG2 Coordinator",
+      "email": "coordinator37@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Soumil Saha",
+      "department": "Physical Education & Sports Science",
+      "role": "Placement Coordinator",
+      "email": "coordinator38@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Sonali Roy",
+      "department": "Sanskrit",
+      "role": "UG4 Coordinator",
+      "email": "coordinator39@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Pritha Mahato",
+      "department": "Sanskrit",
+      "role": "UG4 Coordinator",
+      "email": "coordinator40@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Abantika Dey",
+      "department": "Sanskrit",
+      "role": "PG2 Coordinator",
+      "email": "coordinator41@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Sudha Bar",
+      "department": "Sanskrit",
+      "role": "PG2 Coordinator",
+      "email": "coordinator42@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Ahana Ray",
+      "department": "Sociology",
+      "role": "UG4 Coordinator",
+      "email": "coordinator43@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Rajanya Dey",
+      "department": "Sociology",
+      "role": "UG4 Coordinator",
+      "email": "coordinator44@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Prerona Basu",
+      "department": "Sociology",
+      "role": "PG2 Coordinator",
+      "email": "coordinator45@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    },
+    {
+      "name": "Aatreyee Ghoshal",
+      "department": "Sociology",
+      "role": "PG2 Coordinator",
+      "email": "coordinator46@example.com",
+      "phone": "+91-0000000000",
+      "is_central": false,
+      "central_domain": ""
+    }
+  ]
+}

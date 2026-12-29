@@ -1,0 +1,19 @@
+# Python environment & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+
+# Sensitive local coordinator PII & source directory PDF
+Placement Coordinators Directory*.pdf
+config/coordinators.json
+
+# Generated Excel workbook & local downloaded/scraped data artifacts
+University_Recruiters_Master.xlsx
+data/curricula/
+data/extracted_text/
+data/drive_manifest.json
+data/raw_jobs_checkpoint.csv
+data/scored_jobs.json
+data/scored_jobs.csv
